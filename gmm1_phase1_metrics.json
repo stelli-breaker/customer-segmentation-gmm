@@ -1,0 +1,160 @@
+{
+  "audit": {
+    "raw_rows": 2240,
+    "raw_columns": 29,
+    "missing_values": {
+      "Income": 24
+    },
+    "exact_row_duplicates": 0,
+    "duplicate_ids": 0,
+    "duplicates_ignoring_id": 182,
+    "constant_columns": [
+      "Z_CostContact",
+      "Z_Revenue"
+    ],
+    "unrealistic_year_birth_lt_1920": 3,
+    "unrealistic_income_gt_150k": 8,
+    "income_666666_count": 1,
+    "total_spending_zero_count": 0,
+    "total_purchases_zero_count": 6,
+    "zero_purchase_ids": [
+      5555,
+      3955,
+      6862,
+      11110,
+      9931,
+      11181
+    ],
+    "iqr_outliers_raw": {
+      "TotalSpending": {
+        "q1": 68.75,
+        "q3": 1045.5,
+        "iqr": 976.75,
+        "lower_bound": -1396.375,
+        "upper_bound": 2510.625,
+        "outlier_count": 3
+      },
+      "TotalPurchases": {
+        "q1": 6.0,
+        "q3": 18.0,
+        "iqr": 12.0,
+        "lower_bound": -12.0,
+        "upper_bound": 36.0,
+        "outlier_count": 0
+      },
+      "Recency": {
+        "q1": 24.0,
+        "q3": 74.0,
+        "iqr": 50.0,
+        "lower_bound": -51.0,
+        "upper_bound": 149.0,
+        "outlier_count": 0
+      }
+    }
+  },
+  "summary": {
+    "rows_clean": 2058,
+    "descriptive_stats": {
+      "TotalSpending": {
+        "count": 2058.0,
+        "mean": 606.2405,
+        "std": 602.8382,
+        "min": 5.0,
+        "25%": 69.0,
+        "50%": 396.5,
+        "75%": 1046.5,
+        "max": 2525.0,
+        "median": 396.5,
+        "iqr": 977.5,
+        "skewness": 0.8667,
+        "kurtosis": -0.3276
+      },
+      "TotalPurchases": {
+        "count": 2058.0,
+        "mean": 12.5301,
+        "std": 7.1881,
+        "min": 0.0,
+        "25%": 6.0,
+        "50%": 12.0,
+        "75%": 18.0,
+        "max": 32.0,
+        "median": 12.0,
+        "iqr": 12.0,
+        "skewness": 0.2959,
+        "kurtosis": -1.1108
+      },
+      "Recency": {
+        "count": 2058.0,
+        "mean": 48.9519,
+        "std": 28.9992,
+        "min": 0.0,
+        "25%": 24.0,
+        "50%": 49.0,
+        "75%": 74.0,
+        "max": 99.0,
+        "median": 49.0,
+        "iqr": 50.0,
+        "skewness": 0.0021,
+        "kurtosis": -1.2063
+      }
+    },
+    "transformation_skewness": {
+      "TotalSpending": {
+        "raw": 0.8667,
+        "sqrt": 0.2872,
+        "log1p": -0.3804,
+        "yeo_johnson": -0.1216
+      },
+      "TotalPurchases": {
+        "raw": 0.2959,
+        "sqrt": -0.0998,
+        "log1p": -0.4491,
+        "yeo_johnson": -0.0979
+      },
+      "Recency": {
+        "raw": 0.0021,
+        "sqrt": -0.6285,
+        "log1p": -1.5497
+      }
+    },
+    "yeo_johnson_lambdas": {
+      "TotalSpending": 0.1789,
+      "TotalPurchases": 0.3997
+    },
+    "pearson_correlation": {
+      "TotalSpending": {
+        "TotalSpending": 1.0,
+        "TotalPurchases": 0.8179,
+        "Recency": 0.0134
+      },
+      "TotalPurchases": {
+        "TotalSpending": 0.8179,
+        "TotalPurchases": 1.0,
+        "Recency": 0.0015
+      },
+      "Recency": {
+        "TotalSpending": 0.0134,
+        "TotalPurchases": 0.0015,
+        "Recency": 1.0
+      }
+    },
+    "spearman_correlation": {
+      "TotalSpending": {
+        "TotalSpending": 1.0,
+        "TotalPurchases": 0.9073,
+        "Recency": 0.0151
+      },
+      "TotalPurchases": {
+        "TotalSpending": 0.9073,
+        "TotalPurchases": 1.0,
+        "Recency": 0.0077
+      },
+      "Recency": {
+        "TotalSpending": 0.0151,
+        "TotalPurchases": 0.0077,
+        "Recency": 1.0
+      }
+    }
+  },
+  "strict_team_rows": 2024
+}
